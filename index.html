@@ -406,6 +406,26 @@
   .auth-pass code{ font-family: var(--font-mono); background: var(--code-bg); border:1px solid var(--border); border-radius:6px; padding:4px 8px; font-size:0.85rem; }
   .auth-foot{ text-align:center; font-size:0.72rem; color: var(--muted); }
 
+  /* Biblioteca e Data Pilot demos */
+  .lib-tabs{ flex-wrap:wrap; }
+  .lib-tabs .auth-tab{ flex:1 1 28%; }
+  .lib-sub{ font-family: var(--font-mono); font-size:0.72rem; color: var(--muted); text-transform:uppercase; letter-spacing:0.05em; margin-top:2px; }
+  .lib-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .lib-list{ list-style:none; display:flex; flex-direction:column; gap:8px; }
+  .lib-list li{ border:1px solid var(--border); border-radius:8px; padding:9px 12px; font-size:0.86rem; background: var(--bg); }
+  .lib-list .sub{ display:block; color: var(--muted); font-size:0.78rem; font-family: var(--font-mono); margin-top:2px; }
+  .lib-flag{ font-family: var(--font-mono); font-size:0.7rem; font-weight:700; border-radius:999px; padding:2px 8px; margin-left:6px; }
+  .lib-flag.late{ color:#E5534B; background: rgba(180,52,46,0.15); }
+  .lib-flag.ok{ color: var(--accent-ink); background: var(--accent-soft); }
+  .chat{ display:flex; flex-direction:column; gap:10px; min-height:170px; max-height:300px; overflow-y:auto; padding:2px; }
+  .bubble{ max-width:90%; padding:9px 12px; border-radius:12px; font-size:0.88rem; line-height:1.45; }
+  .bubble.user{ align-self:flex-end; background: var(--accent); color: var(--on-accent); }
+  .bubble.bot{ align-self:flex-start; background: var(--bg); border:1px solid var(--border); }
+  .bubble .tool{ display:block; margin-top:6px; font-family: var(--font-mono); font-size:0.72rem; color: var(--accent-ink); }
+  .chips{ display:flex; flex-wrap:wrap; gap:6px; }
+  .chip{ background: var(--bg); border:1px solid var(--border); border-radius:999px; padding:6px 11px; font-size:0.78rem; color: var(--ink); cursor:pointer; font-family: var(--font-body); }
+  .chip:hover{ border-color: var(--accent); }
+
   .rps-choices{ display:flex; gap: 10px; margin-bottom: 18px; }
   .rps-choice{
     flex:1; padding: 14px 8px; border: 1px solid var(--border); border-radius: 9px;
@@ -527,7 +547,7 @@
         <p class="role-line">Estudante de <strong>Ciência da Computação</strong> — Faculdade Impacta · 2º semestre</p>
         <p class="hero-desc">
           Em busca de uma oportunidade de estágio em Tecnologia, com interesse em
-          <strong>Análise de Dados / Desenvolvedor Python</strong>. Venho construindo minha base em Python, Pandas, Estatística, C#, SQL e banco de dados,
+          <strong>Análise de Dados / Desenvolvedor Python</strong>. Venho construindo minha base em Python, Pandas, SQL, C#, Excel e Power BI,
           e estou pronto para aplicar esse conhecimento em um time e continuar evoluindo na prática.
         </p>
         <div class="cta-row">
@@ -610,8 +630,19 @@
             <span class="tag">Pandas</span>
             <span class="tag">NumPy</span>
             <span class="tag">Matplotlib</span>
-            <span class="tag">Excel (fundamentos)</span>
-            <span class="tag">Power BI (fundamentos)</span>
+            <span class="tag">Plotly</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Power BI</span>
+          </div>
+        </div>
+        <div class="tech-card">
+          <h3>Machine Learning e IA</h3>
+          <div class="tag-list">
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">SHAP</span>
+            <span class="tag">Function Calling</span>
+            <span class="tag">Streamlit</span>
           </div>
         </div>
         <div class="tech-card">
@@ -648,7 +679,7 @@
 
       <div class="projects-grid">
 
-                <div class="project-card">
+        <div class="project-card">
           <span class="project-kicker">industrial-iot-data-pipeline</span>
           <h3>TECFOR Industrial — Pipeline de Análise de Dados</h3>
           <p>Pipeline em Python/Pandas que integra quatro fontes de dados de uma fábrica fictícia (produção, sensores, manutenção e qualidade) para diagnosticar a causa raiz de uma queda de produtividade e de um aumento nos custos de manutenção.</p>
@@ -663,32 +694,66 @@
         </div>
 
         <div class="project-card">
-          <span class="project-kicker">analise-de-producao</span>
-          <h3>Análise de Dados de Produção</h3>
-          <p>Análise de dados de produção de uma indústria metalúrgica fictícia, cruzando registros de produção, cadastro de máquinas e metas mensais para identificar custos, riscos de qualidade e gargalos operacionais.</p>
+          <span class="project-kicker">EnergiaBR-Insights</span>
+          <h3>Consumo de Energia Elétrica em Alagoas</h3>
+          <p>Análise de dados públicos de consumo de energia dos municípios de Alagoas (2010–2025): limpeza da base, evolução anual, ranking de municípios, participação por classe e consumo por consumidor, com gráficos em Plotly.</p>
           <div class="project-tags">
             <span class="tag">Python</span>
             <span class="tag">Pandas</span>
+            <span class="tag">Plotly</span>
           </div>
           <div class="project-actions">
-            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/An-lise-de-Dados-de-Produ-o" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
+            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/EnergiaBR-Insights" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
           </div>
         </div>
 
         <div class="project-card">
-          <span class="project-kicker">stock.py</span>
-          <h3>Controle de Estoque</h3>
-          <p>Script em Python para cadastrar produtos, controlar quantidades em estoque e remover itens — praticando lógica de programação, estruturas de dados e validação de entradas.</p>
+          <span class="project-kicker">biblioteca.py</span>
+          <h3>Sistema de Biblioteca — Python e SQLite</h3>
+          <p>Banco relacional com 10 tabelas, chaves estrangeiras e restrições, regras de empréstimo, devolução e multa por atraso, diagrama ER e consultas analíticas com JOIN e GROUP BY.</p>
           <div class="project-tags">
             <span class="tag">Python</span>
-            <span class="tag">CRUD</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">SQL</span>
           </div>
           <div class="project-actions">
-            <button class="demo-btn" data-demo="stock">
+            <button class="demo-btn" data-demo="lib">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              Ver em ação
+              Testar
             </button>
-            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/StockPy" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
+            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/biblioteca.py" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-kicker">deteccao_fraudes_cartao_credito</span>
+          <h3>Detecção de Fraudes em Cartão de Crédito</h3>
+          <p>Machine learning em 284.807 transações com classes muito desbalanceadas: comparação de modelos, undersampling e oversampling, métricas como Recall, F1 e ROC-AUC e interpretação com SHAP.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <div class="project-actions">
+            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/deteccao_fraudes_cartao_credito.ipynb" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <span class="project-kicker">Data-Pilot</span>
+          <h3>Data Pilot — Assistente de Vendas com IA</h3>
+          <p>Assistente que usa IA e Function Calling para responder perguntas em linguagem natural sobre vendas (base simulada), com indicadores calculados em Pandas e interface de chat em Streamlit.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">IA</span>
+          </div>
+          <div class="project-actions">
+            <button class="demo-btn" data-demo="pilot">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Testar
+            </button>
+            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/Data-Pilot" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
           </div>
         </div>
 
@@ -710,59 +775,10 @@
           </div>
         </div>
 
-        <div class="project-card">
-          <span class="project-kicker">lista_de_tarefas.py</span>
-          <h3>Lista de Tarefas</h3>
-          <p>Aplicação de linha de comando para adicionar, concluir e remover tarefas — meu primeiro projeto organizando dados em memória e tratando as escolhas do usuário.</p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Lógica</span>
-          </div>
-          <div class="project-actions">
-            <button class="demo-btn" data-demo="todo">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              Ver em ação
-            </button>
-            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/Lista-de-tarefas" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <span class="project-kicker">jokenpo.py</span>
-          <h3>Pedra, Papel e Tesoura</h3>
-          <p>Jogo em Python contra o computador, com jogadas aleatórias e placar de vitórias — usado para praticar estruturas condicionais e a biblioteca random.</p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Random</span>
-          </div>
-          <div class="project-actions">
-            <button class="demo-btn" data-demo="rps">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              Ver em ação
-            </button>
-            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/Jogo-de-pedra-papel-e-tesoura" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <span class="project-kicker">SaborLocal</span>
-          <h3>SaborLocal — App de restaurantes</h3>
-          <p>Plataforma de delivery inspirada no iFood, desenvolvida no FlutterFlow. Projeto usado para praticar construção de interfaces mobile e lógica em Flutter/Dart de forma visual.</p>
-          <div class="project-tags">
-            <span class="tag">Flutter</span>
-            <span class="tag">Dart</span>
-            <span class="tag">FlutterFlow</span>
-            <span class="tag">Mobile</span>
-          </div>
-          <div class="project-actions">
-            <a class="project-link" href="https://github.com/scudelerlucasb-a11y/SaborLocal" target="_blank" rel="noopener noreferrer">Código no GitHub →</a>
-          </div>
-        </div>
-
       </div>
 
       <div class="cta-band">
-        <p>Os códigos-fonte originais em Python de cada projeto ficam disponíveis no meu GitHub.</p>
+        <p>Outros projetos e exercícios menores estão disponíveis no meu GitHub.</p>
         <a class="btn btn-primary" href="https://github.com/scudelerlucasb-a11y" target="_blank" rel="noopener noreferrer">Ver repositórios no GitHub</a>
       </div>
     </div>
@@ -796,16 +812,20 @@
       </div>
       <div class="cert-grid">
         <div class="cert-card">
-          <span class="cert-name">Trilha de Conhecimento — Linguagem de Programação Python</span>
+          <span class="cert-name">Linguagem de Programação Python (Trilha de Conhecimento) — Fundação Bradesco</span>
           <span class="cert-hours">53h</span>
         </div>
         <div class="cert-card">
-          <span class="cert-name">Administrando Banco de Dados</span>
+          <span class="cert-name">Administrando Banco de Dados — Fundação Bradesco</span>
           <span class="cert-hours">15h</span>
         </div>
         <div class="cert-card">
           <span class="cert-name">Desenvolvimento em Python — FIAP</span>
           <span class="cert-hours">80h</span>
+        </div>
+        <div class="cert-card">
+          <span class="cert-name">Big Data &amp; Analytics — FIAP (Nano Course)</span>
+          <span class="cert-hours">60h</span>
         </div>
         <div class="cert-card">
           <span class="cert-name">Linguagem C# — SENAI</span>
@@ -820,20 +840,12 @@
           <span class="cert-hours">8h</span>
         </div>
         <div class="cert-card">
-          <span class="cert-name">Power BI (fundamentos) — Santander Open Academy</span>
+          <span class="cert-name">Power BI — Santander Open Academy</span>
           <span class="cert-hours">8h</span>
         </div>
         <div class="cert-card">
           <span class="cert-name">SQLite Fundamentals — Coddy</span>
           <span class="cert-hours">2026</span>
-        </div>
-        <div class="cert-card">
-          <span class="cert-name">Santander Coders — Python</span>
-          <span class="cert-hours">2026</span>
-        </div>
-        <div class="cert-card">
-          <span class="cert-name">Cursos de inglês (3) — Santander Open Academy</span>
-          <span class="cert-hours">8h cada</span>
         </div>
       </div>
     </div>
@@ -899,14 +911,12 @@
   const demoClose = document.getElementById('demoClose');
   let lastFocused = null;
 
-  const demoNote = 'Demonstração interativa reimplementada em JavaScript para rodar direto no navegador. O código-fonte original em Python está no repositório do GitHub.';
 
   function openDemo(kind){
     lastFocused = document.activeElement;
-    if(kind === 'todo'){ demoTitle.textContent = 'Lista de Tarefas — em ação'; renderTodo(); }
-    if(kind === 'rps'){ demoTitle.textContent = 'Pedra, Papel e Tesoura — em ação'; renderRps(); }
-    if(kind === 'stock'){ demoTitle.textContent = 'Controle de Estoque — em ação'; renderStock(); }
     if(kind === 'auth'){ demoTitle.textContent = 'AuthSystem — cadastro e login'; renderAuth(); }
+    if(kind === 'lib'){ demoTitle.textContent = 'Sistema de Biblioteca — em ação'; renderLib(); }
+    if(kind === 'pilot'){ demoTitle.textContent = 'Data Pilot — em ação'; renderPilot(); }
     overlay.classList.add('open');
     document.body.style.overflow = 'hidden';
     demoClose.focus();
@@ -926,158 +936,6 @@
   document.querySelectorAll('[data-demo]').forEach(btn => {
     btn.addEventListener('click', () => openDemo(btn.getAttribute('data-demo')));
   });
-
-  /* ---- Lista de Tarefas ---- */
-  let todoItems = [
-    { text: 'Estudar SQL', done: false },
-    { text: 'Enviar portfólio', done: true }
-  ];
-
-  function renderTodo(){
-    demoBody.innerHTML = `
-      <p class="demo-note">${demoNote}</p>
-      <div class="mini-app-row">
-        <input type="text" class="mini-input" id="todoInput" placeholder="Adicionar nova tarefa..." maxlength="60">
-        <button class="mini-btn" id="todoAddBtn">Adicionar</button>
-      </div>
-      <ul class="mini-list" id="todoList"></ul>
-    `;
-    paintTodo();
-    document.getElementById('todoAddBtn').addEventListener('click', addTodo);
-    document.getElementById('todoInput').addEventListener('keydown', (e) => { if(e.key === 'Enter') addTodo(); });
-  }
-
-  function addTodo(){
-    const input = document.getElementById('todoInput');
-    const value = input.value.trim();
-    if(!value) return;
-    todoItems.push({ text: value, done: false });
-    input.value = '';
-    paintTodo();
-  }
-
-  function paintTodo(){
-    const list = document.getElementById('todoList');
-    if(todoItems.length === 0){
-      list.innerHTML = '<li class="mini-empty">Nenhuma tarefa cadastrada.</li>';
-      return;
-    }
-    list.innerHTML = todoItems.map((item, i) => `
-      <li class="${item.done ? 'done' : ''}">
-        <label style="display:flex; align-items:center; gap:10px; cursor:pointer;">
-          <input type="checkbox" data-i="${i}" class="todoCheck" ${item.done ? 'checked' : ''}>
-          <span class="task-text">${item.text.replace(/</g,'&lt;')}</span>
-        </label>
-        <button data-i="${i}" class="todoDel" aria-label="Remover tarefa">✕</button>
-      </li>
-    `).join('');
-    list.querySelectorAll('.todoCheck').forEach(cb => {
-      cb.addEventListener('change', () => { todoItems[+cb.dataset.i].done = cb.checked; paintTodo(); });
-    });
-    list.querySelectorAll('.todoDel').forEach(btn => {
-      btn.addEventListener('click', () => { todoItems.splice(+btn.dataset.i, 1); paintTodo(); });
-    });
-  }
-
-  /* ---- Pedra, Papel e Tesoura ---- */
-  let rpsScore = { win: 0, lose: 0, draw: 0 };
-  const rpsOptions = { pedra: '✊', papel: '✋', tesoura: '✌️' };
-  const rpsBeats = { pedra: 'tesoura', papel: 'pedra', tesoura: 'papel' };
-
-  function renderRps(){
-    demoBody.innerHTML = `
-      <p class="demo-note">${demoNote}</p>
-      <div class="rps-choices">
-        ${Object.entries(rpsOptions).map(([key, emoji]) => `
-          <button class="rps-choice" data-choice="${key}" aria-label="Jogar ${key}">${emoji}</button>
-        `).join('')}
-      </div>
-      <div class="rps-result" id="rpsResult" aria-live="polite">Escolha sua jogada.</div>
-      <div class="rps-score">
-        <div>Vitórias<strong id="rpsWin">${rpsScore.win}</strong></div>
-        <div>Empates<strong id="rpsDraw">${rpsScore.draw}</strong></div>
-        <div>Derrotas<strong id="rpsLose">${rpsScore.lose}</strong></div>
-      </div>
-    `;
-    demoBody.querySelectorAll('.rps-choice').forEach(btn => {
-      btn.addEventListener('click', () => playRps(btn.dataset.choice));
-    });
-  }
-
-  function playRps(playerChoice){
-    const keys = Object.keys(rpsOptions);
-    const cpuChoice = keys[Math.floor(Math.random() * keys.length)];
-    const resultEl = document.getElementById('rpsResult');
-    let outcome;
-    if(playerChoice === cpuChoice){ outcome = 'draw'; rpsScore.draw++; }
-    else if(rpsBeats[playerChoice] === cpuChoice){ outcome = 'win'; rpsScore.win++; }
-    else { outcome = 'lose'; rpsScore.lose++; }
-
-    const msgs = {
-      win: `Você jogou ${rpsOptions[playerChoice]} e o computador jogou ${rpsOptions[cpuChoice]} — você venceu!`,
-      lose: `Você jogou ${rpsOptions[playerChoice]} e o computador jogou ${rpsOptions[cpuChoice]} — você perdeu.`,
-      draw: `Ambos jogaram ${rpsOptions[playerChoice]} — empate!`
-    };
-    resultEl.textContent = msgs[outcome];
-    document.getElementById('rpsWin').textContent = rpsScore.win;
-    document.getElementById('rpsDraw').textContent = rpsScore.draw;
-    document.getElementById('rpsLose').textContent = rpsScore.lose;
-  }
-
-  /* ---- Controle de Estoque ---- */
-  let stockItems = [
-    { name: 'Teclado mecânico', qty: 12 },
-    { name: 'Mouse óptico', qty: 30 }
-  ];
-
-  function renderStock(){
-    demoBody.innerHTML = `
-      <p class="demo-note">${demoNote}</p>
-      <div class="mini-app-row">
-        <input type="text" class="mini-input" id="stockName" placeholder="Nome do produto" maxlength="40" style="flex:2;">
-        <input type="number" class="mini-input" id="stockQty" placeholder="Qtd." min="1" style="flex:1;">
-        <button class="mini-btn" id="stockAddBtn">Adicionar</button>
-      </div>
-      <table class="stock-table">
-        <thead><tr><th>Produto</th><th>Qtd.</th><th></th></tr></thead>
-        <tbody id="stockBody"></tbody>
-      </table>
-      <div class="stock-total"><span>Total em estoque</span><span id="stockTotal">0</span></div>
-    `;
-    paintStock();
-    document.getElementById('stockAddBtn').addEventListener('click', addStock);
-  }
-
-  function addStock(){
-    const nameInput = document.getElementById('stockName');
-    const qtyInput = document.getElementById('stockQty');
-    const name = nameInput.value.trim();
-    const qty = parseInt(qtyInput.value, 10);
-    if(!name || !qty || qty <= 0) return;
-    stockItems.push({ name, qty });
-    nameInput.value = '';
-    qtyInput.value = '';
-    paintStock();
-  }
-
-  function paintStock(){
-    const body = document.getElementById('stockBody');
-    if(stockItems.length === 0){
-      body.innerHTML = '<tr><td colspan="3" class="mini-empty">Nenhum produto cadastrado.</td></tr>';
-    } else {
-      body.innerHTML = stockItems.map((item, i) => `
-        <tr>
-          <td>${item.name.replace(/</g,'&lt;')}</td>
-          <td class="qty">${item.qty}</td>
-          <td><button data-i="${i}" class="stockDel" aria-label="Remover produto">✕</button></td>
-        </tr>
-      `).join('');
-    }
-    document.getElementById('stockTotal').textContent = stockItems.reduce((sum, i) => sum + i.qty, 0);
-    body.querySelectorAll('.stockDel').forEach(btn => {
-      btn.addEventListener('click', () => { stockItems.splice(+btn.dataset.i, 1); paintStock(); });
-    });
-  }
 
   /* ---- AuthSystem ---- */
   let authUsers = [];
@@ -1339,6 +1197,301 @@
 
     const first = demoBody.querySelector('input:not([disabled])');
     if(first && !msg) first.focus();
+  }
+
+
+  /* ---- Sistema de Biblioteca ---- */
+  let lib = null;
+  let libTab = 'livros';
+
+  function libISO(d){ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function libAdd(iso, n){ const p = iso.split('-').map(Number); return libISO(new Date(p[0], p[1] - 1, p[2] + n)); }
+  function libValid(t){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(t)) return false;
+    const p = t.split('-').map(Number);
+    const d = new Date(p[0], p[1] - 1, p[2]);
+    return d.getFullYear() === p[0] && d.getMonth() === p[1] - 1 && d.getDate() === p[2];
+  }
+  function libDiff(a, b){
+    const A = a.split('-').map(Number), B = b.split('-').map(Number);
+    return Math.round((new Date(A[0], A[1] - 1, A[2]) - new Date(B[0], B[1] - 1, B[2])) / 86400000);
+  }
+  function libMoney(v){ return 'R$ ' + v.toFixed(2).replace('.', ','); }
+
+  function renderLib(){
+    const hoje = libISO(new Date());
+    lib = {
+      hoje,
+      categorias: [{ id: 1, genero: 'Romance' }, { id: 2, genero: 'Tecnologia' }, { id: 3, genero: 'Historia' }],
+      funcionarios: [{ nome: 'Maria', cargo: 'bibliotecaria', cracha: '001' }],
+      livros: [
+        { id: 1, titulo: 'Dom Casmurro', tipo: 'fisico', cat: 1 },
+        { id: 2, titulo: 'Python Fluente', tipo: 'fisico', cat: 2 },
+        { id: 3, titulo: 'Sapiens', tipo: 'digital', cat: 3 }
+      ],
+      exemplares: [
+        { codigo: '1001', livro: 1, status: 'emprestado' },
+        { codigo: '1002', livro: 2, status: 'livre' }
+      ],
+      socios: [{ cpf: '12345678900', nome: 'Ana Souza' }],
+      emprestimos: [{ cpf: '12345678900', codigo: '1001', data: libAdd(hoje, -12), prevista: libAdd(hoje, -5), devolucao: null }],
+      multas: []
+    };
+    libTab = 'livros';
+    paintLib();
+  }
+
+  function libShow(text, type){
+    const box = document.getElementById('libMsg');
+    if(!box) return;
+    box.className = 'auth-msg ' + (type || '');
+    box.innerHTML = '';
+    if(!text) return;
+    const ico = document.createElement('span');
+    ico.className = 'ico';
+    ico.textContent = type === 'ok' ? '✓' : (type === 'err' ? '!' : 'i');
+    const t = document.createElement('div');
+    t.textContent = text;
+    box.appendChild(ico);
+    box.appendChild(t);
+  }
+
+  function libTituloDe(codigo){
+    const ex = lib.exemplares.find(e => e.codigo === codigo);
+    return ex ? lib.livros.find(l => l.id === ex.livro).titulo : '';
+  }
+
+  function paintLib(msg){
+    const tabs = [['livros','Livros'],['socios','Sócios'],['emprestimo','Empréstimo'],['devolucao','Devolução'],['aberto','Em aberto']];
+    let html = '<div class="auth-wrap"><div class="auth-tabs lib-tabs" role="tablist">' + tabs.map(t =>
+      `<button class="auth-tab${libTab === t[0] ? ' active' : ''}" role="tab" aria-selected="${libTab === t[0]}" data-tab="${t[0]}">${t[1]}</button>`
+    ).join('') + '</div>';
+
+    if(libTab === 'livros'){
+      const fisicos = lib.livros.filter(l => l.tipo === 'fisico');
+      html += '<div class="lib-sub">Livros cadastrados</div><ul class="lib-list">' + lib.livros.map(l =>
+        `<li>${authEsc(l.titulo)}<span class="sub">${l.tipo} · ${authEsc(lib.categorias.find(c => c.id === l.cat).genero)}</span></li>`
+      ).join('') + '</ul>';
+      html += `
+        <div class="lib-sub">Cadastrar livro</div>
+        <div class="auth-form">
+          <div class="lib-grid">
+            <input type="text" class="mini-input" id="libTitulo" placeholder="Título" maxlength="60" aria-label="Título do livro">
+            <select class="mini-input" id="libTipo" aria-label="Tipo"><option value="fisico">fisico</option><option value="digital">digital</option></select>
+          </div>
+          <input type="text" class="mini-input" id="libCategoria" placeholder="Categoria: Romance, Tecnologia ou Historia" aria-label="Categoria">
+          <button class="auth-primary" id="libAddLivro">Adicionar livro</button>
+        </div>
+        <div class="lib-sub">Cadastrar exemplar (livro físico)</div>
+        <div class="auth-form">
+          <div class="lib-grid">
+            <select class="mini-input" id="libExLivro" aria-label="Livro físico">${fisicos.map(l => `<option value="${l.id}">${authEsc(l.titulo)}</option>`).join('')}</select>
+            <input type="text" class="mini-input" id="libExCodigo" placeholder="Código (só números)" aria-label="Código do exemplar">
+          </div>
+          <button class="auth-ghost" id="libAddExemplar">Adicionar exemplar</button>
+        </div>`;
+    } else if(libTab === 'socios'){
+      html += '<div class="lib-sub">Sócios</div><ul class="lib-list">' + lib.socios.map(s =>
+        `<li>${authEsc(s.nome)}<span class="sub">CPF ${authEsc(s.cpf)}</span></li>`).join('') + '</ul>';
+      html += `
+        <div class="lib-sub">Cadastrar sócio</div>
+        <div class="auth-form">
+          <input type="text" class="mini-input" id="libCpf" placeholder="CPF" maxlength="14" aria-label="CPF">
+          <input type="text" class="mini-input" id="libNome" placeholder="Nome" maxlength="60" aria-label="Nome">
+          <input type="text" class="mini-input" id="libNasc" placeholder="Nascimento (AAAA-MM-DD)" maxlength="10" aria-label="Data de nascimento">
+          <button class="auth-primary" id="libAddSocio">Adicionar sócio</button>
+        </div>`;
+    } else if(libTab === 'emprestimo'){
+      const livres = lib.exemplares.filter(e => e.status === 'livre');
+      html += '<div class="lib-sub">Exemplares livres</div>' + (livres.length
+        ? '<ul class="lib-list">' + livres.map(e => `<li>${e.codigo}: ${authEsc(libTituloDe(e.codigo))}</li>`).join('') + '</ul>'
+        : '<p class="mini-empty">Nenhum exemplar livre</p>');
+      html += `
+        <p class="demo-note">Para testar: CPF 12345678900 · crachá 001 · exemplar livre 1002</p>
+        <div class="auth-form">
+          <input type="text" class="mini-input" id="libECpf" placeholder="CPF do sócio" aria-label="CPF do sócio">
+          <div class="lib-grid">
+            <input type="text" class="mini-input" id="libECodigo" placeholder="Código do exemplar" aria-label="Código do exemplar">
+            <input type="text" class="mini-input" id="libECracha" placeholder="Crachá do funcionário" aria-label="Crachá">
+          </div>
+          <div class="lib-grid">
+            <input type="text" class="mini-input" id="libEData" value="${lib.hoje}" aria-label="Data do empréstimo">
+            <input type="text" class="mini-input" id="libEPrev" value="${libAdd(lib.hoje, 7)}" aria-label="Previsão de devolução">
+          </div>
+          <button class="auth-primary" id="libEmprestar">Registrar empréstimo</button>
+        </div>`;
+    } else if(libTab === 'devolucao'){
+      html += `
+        <p class="demo-note">Para testar: devolva o exemplar 1001 (empréstimo atrasado). A multa é de R$ 2,00 por dia de atraso.</p>
+        <div class="auth-form">
+          <input type="text" class="mini-input" id="libDCodigo" placeholder="Código do exemplar devolvido" aria-label="Código do exemplar">
+          <input type="text" class="mini-input" id="libDData" value="${lib.hoje}" aria-label="Data da devolução">
+          <button class="auth-primary" id="libDevolver">Registrar devolução</button>
+        </div>`;
+    } else {
+      const abertos = lib.emprestimos.filter(e => e.devolucao === null);
+      html += '<div class="lib-sub">Empréstimos em aberto</div>' + (abertos.length
+        ? '<ul class="lib-list">' + abertos.map(e => {
+            const atrasado = e.prevista < lib.hoje;
+            const nome = lib.socios.find(s => s.cpf === e.cpf).nome;
+            return `<li>${authEsc(nome)} - ${authEsc(libTituloDe(e.codigo))}<span class="sub">previsto para ${e.prevista}<span class="lib-flag ${atrasado ? 'late' : 'ok'}">${atrasado ? 'ATRASADO' : 'no prazo'}</span></span></li>`;
+          }).join('') + '</ul>'
+        : '<p class="mini-empty">Nenhum empréstimo em aberto</p>');
+      if(lib.multas.length){
+        html += `<p class="demo-note">Multas geradas nesta demonstração: ${libMoney(lib.multas.reduce((a, b) => a + b, 0))}</p>`;
+      }
+    }
+
+    html += '<div class="auth-msg" id="libMsg" role="status"></div>';
+    html += '<div class="auth-foot">Simulação em JavaScript do sistema de biblioteca (Python + SQLite), com as mesmas regras e mensagens. Os dados ficam só nesta página e somem ao fechar.</div></div>';
+    demoBody.innerHTML = html;
+    if(msg) libShow(msg.text, msg.type);
+
+    const $ = id => document.getElementById(id);
+    const on = (id, fn) => { const el = $(id); if(el) el.addEventListener('click', fn); };
+    demoBody.querySelectorAll('.auth-tab').forEach(b => b.addEventListener('click', () => { libTab = b.dataset.tab; paintLib(); }));
+
+    on('libAddLivro', () => {
+      const titulo = $('libTitulo').value.trim();
+      const tipo = $('libTipo').value;
+      const cat = lib.categorias.find(c => c.genero.toLowerCase() === $('libCategoria').value.trim().toLowerCase());
+      if(!titulo){ libShow('Digite o título do livro.', 'err'); return; }
+      if(!cat){ libShow('Categoria não encontrada', 'err'); return; }
+      lib.livros.push({ id: lib.livros.length + 1, titulo, tipo, cat: cat.id });
+      paintLib({ text: 'Livro adicionado com sucesso. ' + (tipo === 'fisico' ? 'Para emprestar, cadastre um exemplar dele logo abaixo.' : 'Livro digital não tem exemplar e não pode ser emprestado.'), type: 'ok' });
+    });
+
+    on('libAddExemplar', () => {
+      const sel = $('libExLivro');
+      const codigo = $('libExCodigo').value.trim();
+      if(!sel || !sel.value){ libShow('Nenhum livro físico cadastrado', 'err'); return; }
+      if(!/^\d+$/.test(codigo)){ libShow('O código deve ter apenas números', 'err'); return; }
+      if(lib.exemplares.some(e => e.codigo === codigo)){ libShow('Erro: esse código de exemplar já existe', 'err'); return; }
+      lib.exemplares.push({ codigo, livro: Number(sel.value), status: 'livre' });
+      paintLib({ text: 'Exemplar adicionado com sucesso', type: 'ok' });
+    });
+
+    on('libAddSocio', () => {
+      const cpf = $('libCpf').value.trim();
+      if(lib.socios.some(s => s.cpf === cpf) && cpf){ libShow('Esse sócio já está cadastrado', 'err'); return; }
+      const nome = $('libNome').value.trim();
+      const nasc = $('libNasc').value.trim();
+      if(!cpf || !nome){ libShow('Preencha o CPF e o nome do sócio.', 'err'); return; }
+      if(!libValid(nasc)){ libShow('Data inválida. Use o formato AAAA-MM-DD', 'err'); return; }
+      lib.socios.push({ cpf, nome });
+      paintLib({ text: 'Sócio adicionado com sucesso. Bem vindo: ' + nome, type: 'ok' });
+    });
+
+    on('libEmprestar', () => {
+      const cpf = $('libECpf').value.trim();
+      const codigo = $('libECodigo').value.trim();
+      const cracha = $('libECracha').value.trim();
+      const data = $('libEData').value.trim();
+      const prev = $('libEPrev').value.trim();
+      if(!lib.socios.some(s => s.cpf === cpf)){ libShow('Sócio não cadastrado. Use a aba Sócios para cadastrar primeiro.', 'err'); return; }
+      if(!lib.exemplares.some(e => e.status === 'livre')){ libShow('Nenhum exemplar livre', 'err'); return; }
+      if(!/^\d+$/.test(codigo)){ libShow('O código deve ter apenas números', 'err'); return; }
+      const ex = lib.exemplares.find(e => e.codigo === codigo && e.status === 'livre');
+      if(!ex){ libShow('Exemplar não encontrado ou não está livre', 'err'); return; }
+      if(!lib.funcionarios.some(f => f.cracha === cracha)){ libShow('Funcionário não encontrado', 'err'); return; }
+      if(!libValid(data) || !libValid(prev)){ libShow('Data inválida. Use o formato AAAA-MM-DD', 'err'); return; }
+      if(prev < data){ libShow('Erro: a previsão não pode ser antes da data do empréstimo', 'err'); return; }
+      lib.emprestimos.push({ cpf, codigo, data, prevista: prev, devolucao: null });
+      ex.status = 'emprestado';
+      paintLib({ text: 'Empréstimo registrado com sucesso', type: 'ok' });
+    });
+
+    on('libDevolver', () => {
+      const codigo = $('libDCodigo').value.trim();
+      const data = $('libDData').value.trim();
+      if(!/^\d+$/.test(codigo)){ libShow('O código deve ter apenas números', 'err'); return; }
+      const emp = lib.emprestimos.find(e => e.codigo === codigo && e.devolucao === null);
+      if(!emp){ libShow('Nenhum empréstimo em aberto para esse exemplar', 'err'); return; }
+      if(!libValid(data)){ libShow('Data inválida. Use o formato AAAA-MM-DD', 'err'); return; }
+      const dias = libDiff(data, emp.prevista);
+      emp.devolucao = data;
+      lib.exemplares.find(e => e.codigo === codigo).status = 'livre';
+      if(dias > 0){
+        lib.multas.push(dias * 2);
+        paintLib({ text: 'Devolução registrada com ' + dias + ' dia(s) de atraso. Multa de ' + libMoney(dias * 2), type: 'ok' });
+      } else {
+        paintLib({ text: 'Devolução registrada no prazo', type: 'ok' });
+      }
+    });
+  }
+
+  /* ---- Data Pilot ---- */
+  const PILOT_FUNCS = [
+    { keys: ['receita'], fn: 'calcular_receita_total', ans: 'A receita total das vendas concluídas foi de R$ 1.240.324,80.' },
+    { keys: ['ticket', 'medio'], fn: 'calcular_ticket_medio', ans: 'O ticket médio das vendas concluídas foi de R$ 1.560,16.' },
+    { keys: ['cancel'], fn: 'calcular_taxa_cancelamento', ans: 'A taxa de cancelamento foi de 9,90% dos pedidos.' },
+    { keys: ['cliente'], fn: 'calcular_clientes_unicos', ans: '274 clientes únicos realizaram compras concluídas.' },
+    { keys: ['pedido', 'quantos'], fn: 'calcular_total_pedidos', ans: 'Foram 795 pedidos concluídos.' }
+  ];
+  const PILOT_SUGGESTIONS = [
+    'Qual foi a receita total das vendas concluídas?',
+    'Quantos pedidos concluídos existem?',
+    'Qual é o ticket médio das vendas?',
+    'Quantos clientes únicos fizeram compras?',
+    'Qual é a taxa de cancelamento dos pedidos?'
+  ];
+
+  function renderPilot(){
+    demoBody.innerHTML = `
+      <div class="auth-wrap">
+        <p class="demo-note">Simulação do Data Pilot. Na versão real, uma IA (OpenRouter) escolhe a função Python por Function Calling e o Pandas calcula o número. Aqui as respostas são pré-programadas, com os valores reais da base simulada de 1.000 pedidos.</p>
+        <div class="chat" id="pilotChat" aria-live="polite"></div>
+        <div class="chips">${PILOT_SUGGESTIONS.map(q => `<button type="button" class="chip">${q}</button>`).join('')}</div>
+        <div class="mini-app-row" style="margin-bottom:0;">
+          <input type="text" class="mini-input" id="pilotInput" placeholder="Pergunte sobre as vendas..." maxlength="120" aria-label="Pergunta">
+          <button class="mini-btn" id="pilotSend">Enviar</button>
+        </div>
+        <div class="auth-foot"><a class="auth-link" href="https://colab.research.google.com/github/scudelerlucasb-a11y/Data-Pilot/blob/main/Data_Pilot.ipynb" target="_blank" rel="noopener noreferrer">Abrir o notebook no Google Colab</a></div>
+      </div>`;
+    pilotAdd('bot', 'Olá! Sou o assistente do Data Pilot. Pergunte sobre receita, pedidos, ticket médio, clientes únicos ou cancelamento.');
+    demoBody.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => pilotAsk(c.textContent)));
+    document.getElementById('pilotSend').addEventListener('click', () => pilotAsk(document.getElementById('pilotInput').value));
+    document.getElementById('pilotInput').addEventListener('keydown', e => { if(e.key === 'Enter') pilotAsk(e.target.value); });
+  }
+
+  function pilotAdd(who, text, tool){
+    const chat = document.getElementById('pilotChat');
+    if(!chat) return null;
+    const b = document.createElement('div');
+    b.className = 'bubble ' + who;
+    b.textContent = text;
+    if(tool){
+      const t = document.createElement('span');
+      t.className = 'tool';
+      t.textContent = 'função executada: ' + tool + '()';
+      b.appendChild(t);
+    }
+    chat.appendChild(b);
+    chat.scrollTop = chat.scrollHeight;
+    return b;
+  }
+
+  function pilotAsk(q){
+    q = (q || '').trim();
+    if(!q) return;
+    const input = document.getElementById('pilotInput');
+    if(input) input.value = '';
+    pilotAdd('user', q);
+    const wait = pilotAdd('bot', 'Analisando a pergunta...');
+    setTimeout(() => {
+      if(!wait || !wait.isConnected) return;
+      const n = q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const hit = PILOT_FUNCS.find(f => f.keys.some(k => n.includes(k)));
+      wait.textContent = hit ? hit.ans : 'Não encontrei um indicador para essa pergunta. Tente perguntar sobre receita total, pedidos, ticket médio, clientes únicos ou taxa de cancelamento.';
+      if(hit){
+        const t = document.createElement('span');
+        t.className = 'tool';
+        t.textContent = 'função executada: ' + hit.fn + '()';
+        wait.appendChild(t);
+      }
+      const chat = document.getElementById('pilotChat');
+      if(chat) chat.scrollTop = chat.scrollHeight;
+    }, 450);
   }
 
 </script>
